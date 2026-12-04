@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "obsidian_daily_processor",
+  "project_id": "41e7e6bd-2e39-4d72-85da-259ce88ec898"
+}
